@@ -1,0 +1,295 @@
+\documentclass[10pt, letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc} % needed for bold small caps
+\usepackage[margin=0.75in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{array}
+\usepackage[none]{hyphenat}
+\usepackage{microtype}
+%\hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue} %to set links to color
+\usepackage{xcolor} % Required for custom color mixing
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!75!black, % A deep, professional navy blue
+    urlcolor=blue!75!black,  % Applied to your SSRN and Email links
+    pdfborder={0 0 0}        % Ensures the turquoise boxes are gone
+}
+\usepackage{datetime}
+\newdateformat{monthyear}{\monthname[\THEMONTH] \THEYEAR}
+ 
+% Formatting Section Headers: Minimalist, All-Caps, with a thin rule
+\titleformat{\section}{\normalsize\bfseries\scshape}{}{0pt}{}[\titlerule]
+\titlespacing{\section}{0pt}{9pt}{4pt}
+ 
+% Custom command for consistent education/work entries
+\newcommand{\entry}[4]{
+  \noindent \textbf{#1} \hfill #2 \\
+  \textit{#3} \hfill #4 \par \vspace{3pt}
+}
+ 
+ 
+% Presentations: label followed by a semicolon list; wrapped lines align with the list
+\newlength{\preslabel}
+\newcommand{\presentations}[2][Presentations]{%
+  \par{\small\settowidth{\preslabel}{\textit{Presentations:}\ }%
+  \noindent\hangindent=\preslabel\hangafter=1
+  \makebox[\preslabel][l]{\textit{#1:}}#2\par}}
+ 
+\begin{document}
+ 
+% \begin{center}
+%     {\Large \textbf{ANNA ZSOFIA CSIKY}} \\
+%     \vspace{4pt}
+%     \small
+%     WU (Vienna University of Economics and Business) \\ 
+%     Institute for Finance, Banking and Insurance $|$ Department of Finance, Accounting and Statistics \\
+%     Welthandelsplatz 1, 1020 Vienna, Austria \\
+%     \href{mailto:anna.zsofia.csiky@wu.ac.at}{anna.zsofia.csiky@wu.ac.at} $|$ +43-1-31336-6420
+% \end{center}
+ 
+% \begin{center}
+%     {\Large \textbf{ANNA ZSOFIA CSIKY}}
+% \end{center}
+% \vspace{6pt}
+ 
+% \noindent
+% \begin{minipage}[t]{0.52\textwidth}
+%     \small
+%     WU (Vienna University of Economics and Business) \\
+%     Institute for Finance, Banking and Insurance \\
+%     Welthandelsplatz 1, 1020 Vienna, Austria
+% \end{minipage}
+% \hfill
+% \begin{minipage}[t]{0.44\textwidth}
+%     \small \raggedleft
+%     \href{mailto:anna.zsofia.csiky@wu.ac.at}{anna.zsofia.csiky@wu.ac.at} \\
+%     +43-1-31336-6420 \\
+%     Citizenship: Hungarian (EU) $\cdot$ US
+% \end{minipage}
+% \vspace{8pt}
+ 
+\begin{center}
+    {\LARGE\textbf{\textls[80]{\textsc{Anna Zsofia Csiky}}}}
+\end{center}
+%\vspace{4pt}
+%\noindent\rule{\textwidth}{0.4pt}
+\par\vspace{4pt}
+\noindent
+\begin{minipage}[t]{0.55\textwidth}
+    \small
+    WU (Vienna University of Economics and Business) \\
+    Department of Finance, Accounting and Statistics \\
+    %Institute for Finance, Banking and Insurance \\
+    Welthandelsplatz 1, 1020 Vienna, Austria
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.40\textwidth}
+    \small \raggedleft
+    \href{mailto:anna.zsofia.csiky@wu.ac.at}{anna.zsofia.csiky@wu.ac.at} \\
+    +43 1 31336 6420 \\
+    \href{https://annacsiky.com}{annacsiky.com}
+    %Citizenship: Hungarian (EU) and US
+\end{minipage}
+\par\vspace{3pt}
+ 
+ 
+\section{Education}
+%\entry{WU (Vienna University of Economics and Business)}{2020 -- 2026}{PhD in Finance}{Vienna, AT}
+\entry{WU (Vienna University of Economics and Business)}{2020 -- 2026}{PhD in Economic and Social Sciences with Finance Specialization and VGSF Course Program}{Vienna, AT}
+\vspace{-3pt}{\small \noindent Committee: Stefan Pichler, Rainer Jankowitsch, Melissa Porras Prado}%; Committee Member: Melissa Porras Prado\par} 
+% \vspace{-3pt}{\small \noindent Supervisor: Stefan Pichler; Co-Supervisor: Rainer Jankowitsch}%; Committee Member: Melissa Porras Prado\par} 
+ \par
+ \vspace{3pt}
+\entry{NYU Stern School of Business}{ October 2024}{Visiting PhD Student}{New York, US}
+%  \par
+% \vspace{2pt}
+\entry{WU (Vienna University of Economics and Business)}{2018 -- 2020}{MSc Quantitative Finance}{Vienna, AT}
+
+% \par
+% \vspace{2pt}
+\entry{University of Pecs, Faculty of Business and Economics \\ Middlesex University London}{2014 -- 2017}{BA Business Administration and Management (Double Degree)}{Pecs, HU}
+
+ 
+\section{Academic Experience}
+% \entry{WU (Vienna University of Economics and Business)}{2026 -- Present}{Assistant Professor (Non-Tenure Track)}{Vienna, AT}
+\entry{WU (Vienna University of Economics and Business)}{2026 -- Present}{Postdoctoral Researcher}{Vienna, AT}
+\entry{WU (Vienna University of Economics and Business)}{2020 -- 2026}{University Assistant Prae Doc}{Vienna, AT}
+%\entry{NYU Stern School of Business}{2024/10}{Visiting Scholar}{City of New York, US}
+\entry{WU (Vienna University of Economics and Business)}{2019 -- 2020}{Teaching and Research Assistant of Otto Randl and Josef Zechner}{Vienna, AT}
+ 
+ 
+ 
+ 
+ 
+\section{Working Papers}
+ 
+\noindent \textbf{\href{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7756718}{Systematic Allocation of Mutual Fund Managers}} \\
+\textit{Job Market Paper}, 2026
+\presentations{39\textsuperscript{th} Australasian Finance and Banking Conference (2026); Massey Sustainable Finance Conference (2026); 41\textsuperscript{st} Workshop of the Austrian Working Group on Banking and Finance (2026); Academy of Sustainable Finance, Accounting, Accountability and Governance 6\textsuperscript{th} Annual Conference (2026); The Finance Symposium (2026); Vienna Graduate School of Finance PhD Research Seminar (2026)}
+\vspace{3pt}
+ 
+\noindent \textbf{\href{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4986724}{ESG Favoritism in Mutual Fund Families}} \\
+\textit{Joint work with R. Jankowitsch, A. Pasler, and M. G. Subrahmanyam}, 2024
+\presentations{American Finance Association Annual Meeting, Poster Session (2026); 65\textsuperscript{th} Annual Meeting of the Southern Finance Association (2025); 31\textsuperscript{st} Annual Meeting of the German Finance Association (2025)$^{\tiny \ast}$; 37\textsuperscript{th} Australasian Finance and Banking Conference (2024); Massey Sustainable Finance Conference (2024)$^{\tiny \ast}$; C.r.e.d.i.t. Conference (2024); 39\textsuperscript{th} Workshop of the Austrian Working Group on Banking and Finance (2024); Adam Smith Sustainability Conference (2024)$^{\tiny \ast}$}
+\vspace{3pt}
+ 
+\noindent \textbf{\href{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5205143}{The Influence of Manager Characteristics on Mutual Fund Performance: Does Gender Play a Role?}} \\
+\textit{Joint work with S. Pichler}, 2025
+\presentations{16\textsuperscript{th} Annual Financial Markets and Liquidity Conference (2025); European Financial Management Association Annual Meeting (2025); XXVII Applied Economics Meeting (2025)$^{\tiny \ast}$; Behavioural Finance Working Group 18\textsuperscript{th} Annual Conference (2025); Nova--WU Workshop (2025)$^{\tiny \ast}$; Vienna Graduate School of Finance PhD Research Seminar (2025)}
+\vspace{3pt}
+    
+ 
+\noindent \textbf{\href{}{\textcolor{blue!75!black}{Who Navigates the Storm? Manager Features and Mutual Fund Performance under Market Stress}}} \\
+\textit{Joint work with E. Laznik and S. Pichler}, 2026
+\presentations{Sydney Banking and Financial Stability Conference (2026)$^{\tiny \ast}$; 39\textsuperscript{th} Australasian Finance and Banking Conference (2026)$^{\tiny \ast}$; Massey Sustainable Finance Conference (2026)$^{\tiny \ast}$; The 22\textsuperscript{nd} International Behavioural Finance Conference (2026)$^{\tiny \ast}$; Vienna Graduate School of Finance PhD Research Seminar (2026)$^{\tiny \ast}$}
+\vspace{3pt}
+ 
+ 
+ 
+ 
+%\vspace{6pt}
+ 
+ 
+ 
+ 
+\noindent {\tiny $^\ast$ presented by coauthor} %\vspace{8pt}
+ 
+\section{Research Interests}
+Financial Intermediation $\cdot$ Delegated Portfolio Management $\cdot$  Manager Characteristics $\cdot$ Behavioural Finance
+%Financial Intermediation  $\cdot$  Managerial Characteristics $\cdot$ Delegated Portfolio Management $\cdot$ Sustainable Finance
+%Financial Intermediation $\cdot$ Sustainable Finance $\cdot$ Mutual Funds $\cdot$ Risk Management $\cdot$ Financial Decision Making
+ 
+%\newpage
+% \section{Grants \& Outside Recognition}
+% \begin{itemize}[leftmargin=1.5em, nosep]
+%     \item AFA PhD Student Travel Grant (2026)
+%     \item Best Paper Award at The Finance Symposium (2026)
+%     \item Raiffeisen Capital Management Project Funding (2025)
+%     \item NYU Stern Center for Global Economy and Business Faculty Grant (2024)
+%     \item NYU Stern Center for Sustainable Business Research Grant (2024)
+%     \item The Art of Teaching $\cdot$ Digital Teaching Innovation (2024)
+%     \item The Hungarian National Bank's Scholarship of Excellence (2016)
+%     \item Alma Mater Educational Scholarship, University of Pecs (2015, 2016)
+% \end{itemize}
+
+%\newpage
+\section{Grants and Outside Recognition}
+\noindent AFA PhD Student Travel Grant \hfill 2026 \\
+Best Paper Award at The Finance Symposium \hfill 2026 \\
+Raiffeisen Capital Management Project Funding \hfill 2025 \\
+NYU Stern Center for Global Economy and Business Faculty Grant \hfill 2024 \\
+NYU Stern Center for Sustainable Business Research Grant \hfill 2024 \\
+The Art of Teaching $\cdot$ Digital Teaching Innovation \hfill 2024 \\
+The Hungarian National Bank's Scholarship of Excellence \hfill 2016 \\
+Alma Mater Educational Scholarship, University of Pecs \hfill 2015, 2016
+\par
+ 
+ 
+% OG PlACE OF PROFESSIONAL EXPERIENCE
+
+
+
+ 
+\section{Teaching}
+\entry{Risk Management}{2021 Winter Semester -- 2026 Summer Semester}{Finance Specialization Course IV (Undergraduate Level)}{WU}
+ 
+%\entry{Bachelor Thesis Supervision}{2021 Winter Semester -- 2025 Summer Semester}{Nine Undergraduate Theses}{WU}
+\entry{Thesis Supervision}{2021 Winter Semester -- 2025 Summer Semester}{Nine Bachelor's Theses\\ Seven Master's Theses (Co-Supervision)}{WU}
+ 
+ 
+\section{Academic Service}
+ 
+ 
+\noindent \textbf{Conference Discussions} 
+%\begin{description}[leftmargin=3.5em, style=nextline, font=\normalfont\bfseries, nosep]
+\begin{description}[leftmargin=3.5em, style=nextline, font=\normalfont, nosep]
+    \item[2026] 41\textsuperscript{st} Workshop of the Austrian Working Group on Banking and Finance; Academy of Sustainable Finance, Accounting, Accountability and Governance 6\textsuperscript{th} Annual Conference; The Finance Symposium
+    \item[2025] 65\textsuperscript{th} Annual Meeting of the Southern Finance Association; European Financial Management Association Annual Meeting; Behavioural Finance Working Group 18\textsuperscript{th} Annual Conference
+    \item[2024] 37\textsuperscript{th} Australasian Finance and Banking Conference
+\end{description}
+ 
+\vspace{2pt}
+ 
+% \noindent \textbf{Session Chair} 
+% \begin{description}[leftmargin=3.5em, style=nextline, font=\normalfont, nosep]
+% \item[2026] Academy of Sustainable Finance, Accounting, Accountability and Governance 6\textsuperscript{th} Annual Conference %\\ (Management and Financial Decisions Session)
+%     \item[2025] European Financial Management Association Annual Meeting %(Financial Institutions Session)
+%     \end{description}
+% \vspace{2pt}
+
+\noindent \textbf{Referee}
+\begin{description}[leftmargin=3.5em, style=nextline, font=\normalfont, nosep]
+\item[2026] Journal of Economics and Business
+    
+\end{description}
+
+\section{Professional Experience}
+\entry{Institute for Strategic Capital Market Research (ISK)}{2018 -- 2020}{Portfolio Management Program (Analyst, Portfolio Manager)}{Vienna, AT}
+ 
+\entry{Roche Services (Europe) Ltd.}{2018}{German Speaking Accounts Payable Accountant}{Budapest, HU}
+\entry{Morgan Stanley}{2017}{Finance Intern (Brokerage and Clearing)}{Budapest, HU}
+ 
+ 
+ 
+% \section{Technical Skills and Languages}
+% \noindent
+% \begin{tabular}{@{}l l@{}}
+% Languages: & Hungarian (Native), English (Fluent), German (Proficient) \\
+% Software:  & R, \LaTeX, Bloomberg, Morningstar, LSEG Workspace, SPSS \\
+% \end{tabular}
+
+\section{Additional Information}
+\noindent
+\begin{tabular}{@{}l l@{}}
+Languages:   & Hungarian (Native), English (Fluent), German (Proficient) \\
+Software:    & R, \LaTeX, Bloomberg, Morningstar, LSEG Workspace, SPSS \\
+Citizenship: & Hungarian (EU) and US \\
+\end{tabular}
+
+
+\section{References}
+
+\vspace{2pt}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}\small
+\textbf{\href{https://www.wu.ac.at/finance/people/faculty/pichler}{Stefan Pichler}} \\ %(Supervisor)\\
+Professor of Banking and Finance\\
+WU Vienna, VGSF\\
+Phone: +43 1 31336 5006\\
+E-Mail: \href{mailto:stefan.pichler@wu.ac.at}{stefan.pichler@wu.ac.at}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}\small
+\textbf{\href{https://martisubrahmanyam.com/}{Marti G. Subrahmanyam}}\\
+Professor of Finance, Economics\\
+and International Business\\
+NYU Stern School of Business\\
+Phone: +1 212 998 0348\\
+E-Mail: \href{mailto:ms3@stern.nyu.edu}{ms3@stern.nyu.edu}
+\end{minipage}
+
+\vspace{7pt}
+\noindent
+\begin{minipage}[t]{0.48\textwidth}\small
+\textbf{\href{https://www.wu.ac.at/finance/people/faculty/jankowitsch/}{Rainer Jankowitsch}} \\
+Professor of Finance\\
+WU Vienna, VGSF\\
+Phone: +43 1 31336 4340\\
+E-Mail: \href{mailto:rainer.jankowitsch@wu.ac.at}{rainer.jankowitsch@wu.ac.at}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}\small
+\textbf{\href{https://www.novasbe.unl.pt/en/faculty-research/faculty/faculty-detail/id/79/melissa-prado}{Melissa Porras Prado}}\\
+Professor of Finance\\
+Nova School of Business and Economics\\
+E-Mail: \href{mailto:melissa.prado@novasbe.pt}{melissa.prado@novasbe.pt}
+\end{minipage}
+ 
+ 
+% Last updated
+\enlargethispage{1.2\baselineskip}
+\vfill
+%\noindent {\footnotesize\textit{Last updated: \monthyear\today}}
+\noindent {\footnotesize\textcolor{gray}{\textit{Last updated: \monthyear\today}}}
+ 
+\end{document}
